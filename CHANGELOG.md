@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/vergissberlin/railwayapp-listmonk-mcp/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+
+### Chores
+
+* **deps:** update ghcr.io/kieksme/mcp-listmonk docker tag to v2 ([#3](https://github.com/vergissberlin/railwayapp-listmonk-mcp/issues/3)) ([a12c42d](https://github.com/vergissberlin/railwayapp-listmonk-mcp/commit/a12c42d513252bccd2622dc35a2d05c142fd2720))
+
 ## 1.0.0 (2026-10-29)
 
 
